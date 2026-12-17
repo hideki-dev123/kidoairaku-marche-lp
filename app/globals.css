@@ -377,3 +377,23 @@ body{line-height:1.75;-webkit-font-smoothing:antialiased}
 @media (prefers-reduced-motion: reduce) {
   .final-cta > img { width: 100%; }
 }
+
+@media (max-width: 800px) {
+  .final-cta { min-height: max(700px, 100svh); }
+  .final-cta::before { content: none; }
+  .final-cta > img {
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    mask-image: none;
+  }
+  .final-overlay {
+    background-image:
+      linear-gradient(rgba(45, 23, 56, .15), rgba(38, 20, 53, .28) 48%, rgba(37, 25, 59, .12)),
+      linear-gradient(115deg, rgba(241, 43, 116, .7), rgba(255, 119, 49, .52) 24%, rgba(5, 181, 162, .53) 49%, rgba(29, 137, 221, .58) 72%, rgba(141, 62, 185, .7));
+    background-size: 100% 100%, 280% 140%;
+    animation-duration: 18s;
+  }
+}
