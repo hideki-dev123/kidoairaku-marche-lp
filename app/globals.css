@@ -219,8 +219,7 @@ html{scroll-padding-top:78px}.section{padding:clamp(90px,9vw,135px) max(6vw,24px
 .gallery-grid{grid-template-rows:480px 390px}.fit-list p{line-height:1.6}.faq summary{min-height:76px}
 a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--purple);outline-offset:4px}
 @media(max-width:1000px){.topbar nav>a:not(.cta){display:none}.experience-track{grid-template-columns:repeat(3,1fr)}}
-@media(max-width:800px){.section{padding:82px 22px}.manifesto{min-height:auto}.manifesto .section-no{margin-bottom:35px}.manifesto-text h2{font-size:33px;margin-top:40px}.section-head h2{font-size:34px}.about-grid{display:flex;flex-direction:column-reverse;gap:30px}.image-stack{width:100%;height:380px;margin:0}.about-copy{padding:0}.values{margin-top:50px}.experience-track{display:grid;grid-template-columns:1fr;overflow:visible;margin:0}.experience-track article{min-width:0;min-height:0}.experience-track h3{margin:16px 0 10px}.gallery-grid{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:240px 210px;gap:10px}.gallery figure,.gallery .g2,.gallery .g4{height:auto;margin:0!important;border-radius:0}}
-@media(max-width:420px){.gallery-grid{grid-template-rows:200px 180px}}
+@media(max-width:800px){.section{padding:82px 22px}.manifesto{min-height:auto}.manifesto .section-no{margin-bottom:35px}.manifesto-text h2{font-size:33px;margin-top:40px}.section-head h2{font-size:34px}.about-grid{display:flex;flex-direction:column-reverse;gap:30px}.image-stack{width:100%;height:380px;margin:0}.about-copy{padding:0}.values{margin-top:50px}.experience-track{display:grid;grid-template-columns:1fr;overflow:visible;margin:0}.experience-track article{min-width:0;min-height:0}.experience-track h3{margin:16px 0 10px}}
 
 
 /* UI/UX refinement: keep the original rainbow, make the hierarchy calmer. */
@@ -249,7 +248,6 @@ body{line-height:1.75;-webkit-font-smoothing:antialiased}
  .section{padding:80px 22px}.section-head{margin-bottom:38px}.section-head .section-no{margin-bottom:20px}.section-head h2{font-size:clamp(30px,8vw,38px);line-height:1.45}
  .about-grid{gap:28px}.about-copy p,.values p,.fit-note,.faq details p{font-size:15px;line-height:2}.about-copy .large{font-size:20px}.image-stack{height:clamp(300px,92vw,420px);border-radius:6px 60px 6px 6px}
  .values{display:grid;gap:12px}.values article,.values .accent{margin:0;padding:25px;min-height:0}.values h3{margin:16px 0 8px}
- .gallery-grid{grid-template-rows:clamp(180px,53vw,245px) clamp(170px,48vw,220px)}.gallery figcaption{left:9px;bottom:9px;padding:7px 10px;font-size:12px}
  .experience-track article{padding:24px;min-height:0}.experience-track h3{font-size:21px;margin:16px 0 8px}.experience-track p{font-size:15px}
  .voice-grid{display:grid;grid-template-columns:1fr;gap:12px}.note{margin:0;padding:26px;min-height:0}.note p{font-size:16px}.voice-stats{margin-bottom:52px}
  .outline-card{box-shadow:10px 10px 0 rgba(42,178,185,.09)}.event-primary{min-height:240px;border-right:0;border-bottom:1px solid var(--surface-border)}.outline dl>div{padding:20px 0}.prices article{margin-bottom:12px}.faq summary{font-size:16px;padding:22px 0}
@@ -284,7 +282,10 @@ body{line-height:1.75;-webkit-font-smoothing:antialiased}
  .manifesto-text h2 .emphasis{display:block;background:none;box-shadow:inset 0 -.28em rgba(255,209,72,.50)}
  .about-copy .large{font-size:19px;line-height:1.95}.about-copy p{font-size:16px;line-height:1.95}
  .about-copy p + p{margin-top:26px}.values{margin-top:40px}.values article{padding:23px 24px}.values p{font-size:15px}
- .gallery-grid{gap:10px}.gallery figure{border-radius:6px!important}.gallery figcaption{font-size:12px}
+ .gallery figure{border-radius:0;box-shadow:0 14px 40px rgba(76,54,83,.12)}
+ .gallery .g1{border-radius:0 90px 0 0}
+ .gallery .g4{border-radius:0 0 0 90px}
+ .gallery figcaption{left:16px;bottom:16px;padding:8px 14px;font-size:12px;font-weight:400;line-height:1.5;box-shadow:none}
  .fit-list div{grid-template-columns:34px minmax(0,1fr);align-items:start;padding:19px 0;gap:9px}
  .fit-list div>span{padding-top:.4em}.fit-list p{font-size:18px;line-height:1.75}
  .fit-note{font-size:15px;line-height:1.9;margin-top:38px}
