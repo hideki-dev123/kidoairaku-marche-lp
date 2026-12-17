@@ -380,14 +380,14 @@ body{line-height:1.75;-webkit-font-smoothing:antialiased}
 
 @media (max-width: 800px) {
   .final-cta { min-height: max(700px, 100svh); }
-  .final-cta::before { content: none; }
+  .final-cta::before { inset: -14px; filter: blur(10px); }
   .final-cta > img {
-    inset: 0;
+    inset: 15% 0 auto;
     width: 100%;
-    height: 100%;
+    height: clamp(62%, 135vw, 88%);
     object-fit: cover;
-    object-position: center;
-    mask-image: none;
+    object-position: 49% center;
+    mask-image: linear-gradient(transparent, black 9%, black 82%, transparent);
   }
   .final-overlay {
     background-image:
