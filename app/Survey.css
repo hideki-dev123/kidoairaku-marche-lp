@@ -218,6 +218,39 @@
 }
 .survey-source span { display: inline-block; }
 
+.survey-photo {
+  max-width: 740px;
+  margin: clamp(44px, 6vw, 80px) auto 0;
+  text-align: center;
+}
+
+.survey-photo figcaption {
+  display: inline-block;
+  margin-bottom: clamp(20px, 2vw, 28px);
+  font: clamp(22px, 2.5vw, 32px)/1.5 serif;
+  letter-spacing: .08em;
+}
+
+.survey-photo figcaption::after {
+  content: "";
+  display: block;
+  height: .2em;
+  margin-top: -.22em;
+  border-radius: 85% 45% 60% 32%;
+  background: linear-gradient(95deg, var(--pink), var(--orange), var(--yellow), var(--aqua), var(--purple));
+  opacity: .4;
+  transform: rotate(-1deg);
+}
+
+.survey-photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1477 / 1108;
+  object-fit: contain;
+  border-radius: 8px;
+  box-shadow: 0 14px 40px rgba(76,54,83,.12);
+}
+
 @media (min-width: 801px) {
   .survey h2 { font-size: clamp(36px, 4vw, 58px); line-height: 1.4; letter-spacing: .015em; }
 }

@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, type CSSProperties } from "react";
+import Image from "./StaticImage";
 import "./Survey.css";
 
 // From noticing a feeling to taking a step. These are paired rates, not individual scores.
@@ -154,6 +155,10 @@ export default function Survey() {
           </p>
         </div>
       </div>
+      <figure className="survey-photo">
+        <figcaption>当日の様子</figcaption>
+        <Image src="/images/marche-gathering.jpg" alt="第3回 喜怒哀楽全開マルシェの会場での集合写真" />
+      </figure>
     </section>
   );
 }
