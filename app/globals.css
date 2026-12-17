@@ -358,3 +358,22 @@ body{line-height:1.75;-webkit-font-smoothing:antialiased}
 .header-index nav>a:hover .index-arrow{transform:translateY(2px)}
 @media(prefers-reduced-motion:reduce){.index-arrow,.header-index nav>a{transition:none}}
 
+
+/* Keep the whole group in the rainbow background while the existing parallax runs. */
+.final-cta::before {
+  content: "";
+  position: absolute;
+  inset: -42px;
+  background: url("/images/marche-gathering.jpg") center / cover no-repeat;
+  filter: blur(32px);
+}
+.final-cta > img {
+  inset: max(-2vw, 45% - 25vw) 0 auto;
+  margin-inline: auto;
+  width: 91%;
+  height: auto;
+  mask-image: linear-gradient(transparent, black 12%, black 80%, transparent);
+}
+@media (prefers-reduced-motion: reduce) {
+  .final-cta > img { width: 100%; }
+}
